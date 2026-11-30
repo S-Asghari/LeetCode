@@ -27,7 +27,9 @@ class Solution:
             
         # return calculateLIS(0)
 
+        # -------------------
         # NeetCode's solution
+        # -------------------
         n = len(nums)
         if n == 1:
             return 1
