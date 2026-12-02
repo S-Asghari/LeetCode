@@ -119,6 +119,7 @@
 | [2603-collect-coins-in-a-tree](https://github.com/S-Asghari/LeetCode/tree/main/2603-collect-coins-in-a-tree/) | Hard |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/S-Asghari/LeetCode/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/S-Asghari/LeetCode/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
+| [3508-implement-router](https://github.com/S-Asghari/LeetCode/tree/main/3508-implement-router/) | Medium |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/S-Asghari/LeetCode/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/S-Asghari/LeetCode/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/S-Asghari/LeetCode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
@@ -181,6 +182,7 @@
 | [2508-add-edges-to-make-degrees-of-all-nodes-even](https://github.com/S-Asghari/LeetCode/tree/main/2508-add-edges-to-make-degrees-of-all-nodes-even/) | Hard |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/S-Asghari/LeetCode/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/S-Asghari/LeetCode/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
+| [3508-implement-router](https://github.com/S-Asghari/LeetCode/tree/main/3508-implement-router/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/S-Asghari/LeetCode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/S-Asghari/LeetCode/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 ## Bit Manipulation
@@ -368,6 +370,7 @@
 | [0918-maximum-sum-circular-subarray](https://github.com/S-Asghari/LeetCode/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/S-Asghari/LeetCode/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/S-Asghari/LeetCode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
+| [3508-implement-router](https://github.com/S-Asghari/LeetCode/tree/main/3508-implement-router/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -382,6 +385,7 @@
 | [0706-design-hashmap](https://github.com/S-Asghari/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 | [2296-design-a-text-editor](https://github.com/S-Asghari/LeetCode/tree/main/2296-design-a-text-editor/) | Hard |
 | [2642-design-graph-with-shortest-path-calculator](https://github.com/S-Asghari/LeetCode/tree/main/2642-design-graph-with-shortest-path-calculator/) | Hard |
+| [3508-implement-router](https://github.com/S-Asghari/LeetCode/tree/main/3508-implement-router/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -477,6 +481,7 @@
 | [0704-binary-search](https://github.com/S-Asghari/LeetCode/tree/main/0704-binary-search/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/S-Asghari/LeetCode/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [2223-sum-of-scores-of-built-strings](https://github.com/S-Asghari/LeetCode/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
+| [3508-implement-router](https://github.com/S-Asghari/LeetCode/tree/main/3508-implement-router/) | Medium |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/S-Asghari/LeetCode/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -611,6 +616,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0493-reverse-pairs](https://github.com/S-Asghari/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
+| [3508-implement-router](https://github.com/S-Asghari/LeetCode/tree/main/3508-implement-router/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
