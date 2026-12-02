@@ -36,18 +36,6 @@ class Router:
         self.seen.remove(rm_packet)
         self.removalCount[rm_packet.dest] += 1
         return [rm_packet.src, rm_packet.dest, rm_packet.ts]
-
-    def binary_search(self, d, x, target):
-            s, e = x, len(self.destinationIndex[d]) - 1
-            while s <= e:
-                m = s + (e - s) // 2
-                if target < self.destinationIndex[d][m].ts:
-                    e = m - 1
-                elif target > self.destinationIndex[d][m].ts:
-                    s = m + 1
-                else:
-                    return (m, m)
-            return (s, e)
     
     def getCount(self, destination: int, startTime: int, endTime: int) -> int:
         lst = self.destinationIndex.get(destination)
